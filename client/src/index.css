@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.content{
+    min-height: 80vh;
+}
+
+.navbar{
+    background-color: aliceblue !important;
+}
+
+.register-page{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.login-page{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 90vh;
+}
+
+.register-form-heading{
+    font-weight: 600;
+    color: black;
+}
+
+.login-form-heading{
+    font-weight: 600;
+    color: black;
+}
+
+.filters{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 20px;
+    box-shadow: 0 0 3px gray;
+}
+
+.anticon svg{
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.active-icon{
+    color: black;
+}
+
+.inactive-icon{
+    color: rgba(128, 128, 128, 0.7);
+}
+
+.viewData-icons{
+    border: 2px solid black;
+    padding: 8px;
+    align-items: center;
+    display: flex;
+}
